@@ -225,6 +225,9 @@
     },
     "topology": "拓扑"
   },
+  "nomad": {
+    "title": "Nomad"
+  },
   "events": {
     "title": "事件",
     "notFound": "未发现事件",

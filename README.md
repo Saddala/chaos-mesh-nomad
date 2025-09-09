@@ -144,3 +144,11 @@ Chaos Mesh is licensed under the Apache License, Version 2.0. See [LICENSE](./LI
 ## Trademark
 
 Chaos Mesh is a trademark of The Linux Foundation. All rights reserved.
+
+## Nomad Support (Experimental)
+
+This repository now includes a lightweight client for the [Nomad Jobs API](https://developer.hashicorp.com/nomad/api-docs/jobs) and basic Node queries. The client resides in [`pkg/nomad`](pkg/nomad) and provides helpers to submit, inspect, list and delete jobs as well as list and inspect nodes on a Nomad cluster.
+
+These endpoints are exposed through the Chaos Dashboard so that Nomad jobs and nodes can be viewed alongside existing Kubernetes features.
+
+See [`pkg/nomad/README.md`](pkg/nomad/README.md) for usage details.

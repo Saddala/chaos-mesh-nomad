@@ -23,6 +23,7 @@ import ScheduleIcon from '@mui/icons-material/Schedule'
 import ScienceOutlinedIcon from '@mui/icons-material/ScienceOutlined'
 import SettingsOutlinedIcon from '@mui/icons-material/SettingsOutlined'
 import TimelineOutlinedIcon from '@mui/icons-material/TimelineOutlined'
+import WidgetsOutlinedIcon from '@mui/icons-material/WidgetsOutlined'
 import {
   Box,
   CSSObject,
@@ -125,6 +126,10 @@ const listItems = [
   {
     icon: <ScienceOutlinedIcon />,
     text: 'experiments',
+  },
+  {
+    icon: <WidgetsOutlinedIcon />,
+    text: 'nomad',
   },
   {
     icon: <TimelineOutlinedIcon />,

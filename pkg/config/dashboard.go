@@ -48,6 +48,9 @@ type ChaosDashboardConfig struct {
 
 	RootUrl string `envconfig:"ROOT_URL" default:"http://localhost:2333" json:"root_path"`
 
+	// NomadAddress is the base URL of the Nomad server.
+	NomadAddress string `envconfig:"NOMAD_ADDRESS" default:"http://127.0.0.1:4646" json:"nomad_address"`
+
 	// enableProfiling is a flag to enable pprof in controller-manager and chaos-daemon
 	EnableProfiling bool `envconfig:"ENABLE_PROFILING" default:"true" json:"-"`
 

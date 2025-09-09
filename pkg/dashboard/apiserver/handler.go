@@ -23,6 +23,7 @@ import (
 	"github.com/chaos-mesh/chaos-mesh/pkg/dashboard/apiserver/common"
 	"github.com/chaos-mesh/chaos-mesh/pkg/dashboard/apiserver/event"
 	"github.com/chaos-mesh/chaos-mesh/pkg/dashboard/apiserver/experiment"
+	nomadapi "github.com/chaos-mesh/chaos-mesh/pkg/dashboard/apiserver/nomad"
 	"github.com/chaos-mesh/chaos-mesh/pkg/dashboard/apiserver/schedule"
 	"github.com/chaos-mesh/chaos-mesh/pkg/dashboard/apiserver/template"
 	"github.com/chaos-mesh/chaos-mesh/pkg/dashboard/apiserver/workflow"
@@ -34,6 +35,7 @@ var handlerModule = fx.Options(
 		experiment.Bootstrap,
 		schedule.Bootstrap,
 		workflow.Bootstrap,
+		nomadapi.Bootstrap,
 		event.NewService,
 		archive.NewService,
 		gcp.NewService,
@@ -46,6 +48,7 @@ var handlerModule = fx.Options(
 		experiment.Register,
 		schedule.Register,
 		workflow.Register,
+		nomadapi.Register,
 		event.Register,
 		archive.Register,
 		template.Register,
