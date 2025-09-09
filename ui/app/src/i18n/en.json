@@ -224,6 +224,9 @@
     "status": "Status",
     "topology": "Topology"
   },
+  "nomad": {
+    "title": "Nomad"
+  },
   "events": {
     "title": "Events",
     "notFound": "No events found",

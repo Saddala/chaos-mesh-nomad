@@ -21,6 +21,7 @@ import Events from '@/pages/Events'
 import Experiments from '@/pages/Experiments'
 import NewExperiment from '@/pages/Experiments/New'
 import Experiment from '@/pages/Experiments/Single'
+import Nomad from '@/pages/Nomad'
 import Schedules from '@/pages/Schedules'
 import NewSchedule from '@/pages/Schedules/New'
 import Schedule from '@/pages/Schedules/Single'
@@ -76,6 +77,10 @@ const router = createHashRouter([
       {
         path: 'experiments',
         Component: Experiments,
+      },
+      {
+        path: 'nomad',
+        Component: Nomad,
       },
       {
         path: 'experiments/:uuid',
